@@ -1,0 +1,9 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# Exclude admin portal view if accessed as a direct path
+Disallow: /admin-portal
+Disallow: /admin
+
+Sitemap: https://sejalsacademy.com/sitemap.xml
